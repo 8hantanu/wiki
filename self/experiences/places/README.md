@@ -106,7 +106,9 @@
 <details>
   <summary><strong>🇯🇪 Jèrri</strong></summary>
   <ul>
-    <li>Jèrri</li>
+    <li>Gouray</li>
+    <li>Plémont</li>
+    <li>St Hélyi</li>
   </ul>
 </details>
 
