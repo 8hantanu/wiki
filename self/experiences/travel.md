@@ -3,6 +3,9 @@
 See all [places](places)
 
 ## 2026
+- A Malaysian Interlude
+- A Bahrain Stopover
+- Jersey, Channel Islands
 - Closing Summer in Cornwall
 - Coffee, Coast and Cod
 - A Day at Clacton-on-Sea
