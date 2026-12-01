@@ -38,7 +38,7 @@
     <li><a href="london">London</a></li>
     <li><a href="norwich">Norwich</a></li>
     <li><a href="nottingham">Nottingham</a></li>
-    <li><a href="york">York</a></li>
+    <li>York</li>
   </ul>
 </details>
 
