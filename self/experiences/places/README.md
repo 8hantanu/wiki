@@ -104,6 +104,13 @@
 </details>
 
 <details>
+  <summary><strong>🇯🇪 Jèrri</strong></summary>
+  <ul>
+    <li>Jèrri</li>
+  </ul>
+</details>
+
+<details>
   <summary><strong>🇱🇦 ລາວ</strong></summary>
   <ul>
     <li>ສີ່ພັນດອນ</li>
