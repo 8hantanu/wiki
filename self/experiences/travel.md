@@ -4,7 +4,7 @@ See all [places](places)
 
 ## 2026
 - Malaysia in the Rain
-- Bahrain Stopover
+- The Bahrain Stopover
 - Jersey, Channel Islands
 - Closing Summer in Cornwall
 - Coffee, Coast and Cod
