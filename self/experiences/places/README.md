@@ -59,7 +59,7 @@
     <li>St Erth</li>
     <li>St Ives</li>
     <li>Wells-next-the-Sea</li>
-    <li><a href="york">York</a></li>
+    <li>York</li>
   </ul>
 </details>
 

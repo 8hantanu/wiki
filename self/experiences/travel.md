@@ -14,7 +14,7 @@ See all [places](places)
 - Gibraltar's Cliffs, Caves and Coasts
 - The Heart of Wales
 - Northern Ireland
-- [York: Of chocolates, trains and ghosts](places/york#2026-01-10)
+- York: Of chocolates, trains and ghosts
 - Scottish Highlands
 
 ## 2025
