@@ -19,6 +19,13 @@
 </details>
 
 <details>
+  <summary><strong>🇧🇭 البحرين</strong></summary>
+  <ul>
+    <li>المنامة</li>
+  </ul>
+</details>
+
+<details>
   <summary><strong>🇰🇭 កម្ពុជា</strong></summary>
   <ul>
     <li>ចុងឃ្នាស</li>
@@ -104,6 +111,15 @@
     <li>ປາກເຊ</li>
     <li>ວັງວຽງ</li>
     <li>ວຽງຈັນ</li>
+  </ul>
+</details>
+
+<details>
+  <summary><strong>🇲🇾 Malaysia</strong></summary>
+  <ul>
+    <li>Kuala Lumpur</li>
+    <li>Langkawi</li>
+    <li>Pulau Pinang</li>
   </ul>
 </details>
 
