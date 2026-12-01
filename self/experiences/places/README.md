@@ -19,6 +19,13 @@
 </details>
 
 <details>
+  <summary><strong>🇧🇭 البحرين</strong></summary>
+  <ul>
+    <li>المنامة</li>
+  </ul>
+</details>
+
+<details>
   <summary><strong>🇰🇭 កម្ពុជា</strong></summary>
   <ul>
     <li>ចុងឃ្នាស</li>
@@ -52,7 +59,7 @@
     <li>St Erth</li>
     <li>St Ives</li>
     <li>Wells-next-the-Sea</li>
-    <li><a href="york">York</a></li>
+    <li>York</li>
   </ul>
 </details>
 
@@ -97,6 +104,15 @@
 </details>
 
 <details>
+  <summary><strong>🇯🇪 Jèrri</strong></summary>
+  <ul>
+    <li>Gouray</li>
+    <li>Plémont</li>
+    <li>St Hélyi</li>
+  </ul>
+</details>
+
+<details>
   <summary><strong>🇱🇦 ລາວ</strong></summary>
   <ul>
     <li>ສີ່ພັນດອນ</li>
@@ -104,6 +120,15 @@
     <li>ປາກເຊ</li>
     <li>ວັງວຽງ</li>
     <li>ວຽງຈັນ</li>
+  </ul>
+</details>
+
+<details>
+  <summary><strong>🇲🇾 Malaysia</strong></summary>
+  <ul>
+    <li>Kuala Lumpur</li>
+    <li>Langkawi</li>
+    <li>Pulau Pinang</li>
   </ul>
 </details>
 

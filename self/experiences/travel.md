@@ -3,6 +3,9 @@
 See all [places](places)
 
 ## 2026
+- Malaysia in the Rain
+- The Bahrain Stopover
+- Jersey, Channel Islands
 - Closing Summer in Cornwall
 - Coffee, Coast and Cod
 - A Day at Clacton-on-Sea
@@ -11,7 +14,7 @@ See all [places](places)
 - Gibraltar's Cliffs, Caves and Coasts
 - The Heart of Wales
 - Northern Ireland
-- [York: Of chocolates, trains and ghosts](places/york#2026-01-10)
+- York: Of chocolates, trains and ghosts
 - Scottish Highlands
 
 ## 2025
