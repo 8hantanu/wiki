@@ -12,7 +12,7 @@ exclude:
   - "**/AGENTS.md"
 
 footer_content: >
-  [8hantanu](https://8hantanu.net) — [comment](javascript:window.location='mailto:wiki@8hantanu.net?subject='+encodeURIComponent(document.title)) — [previous](..)
+  [8hantanu](https://8hantanu.net) — [comment](javascript:void(location='mailto:comment@'+location.hostname.split('.').slice(-2).join('.')+'?subject='+encodeURIComponent(document.title))) — [previous](..)
 
 favicon: favicon.svg
 
